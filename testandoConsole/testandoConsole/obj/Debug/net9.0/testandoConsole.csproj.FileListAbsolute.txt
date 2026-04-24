@@ -1,0 +1,15 @@
+E:\atividade24.04\testandoConsole\testandoConsole\bin\Debug\net9.0\testandoConsole.exe
+E:\atividade24.04\testandoConsole\testandoConsole\bin\Debug\net9.0\testandoConsole.deps.json
+E:\atividade24.04\testandoConsole\testandoConsole\bin\Debug\net9.0\testandoConsole.runtimeconfig.json
+E:\atividade24.04\testandoConsole\testandoConsole\bin\Debug\net9.0\testandoConsole.dll
+E:\atividade24.04\testandoConsole\testandoConsole\bin\Debug\net9.0\testandoConsole.pdb
+E:\atividade24.04\testandoConsole\testandoConsole\obj\Debug\net9.0\testandoConsole.GeneratedMSBuildEditorConfig.editorconfig
+E:\atividade24.04\testandoConsole\testandoConsole\obj\Debug\net9.0\testandoConsole.AssemblyInfoInputs.cache
+E:\atividade24.04\testandoConsole\testandoConsole\obj\Debug\net9.0\testandoConsole.AssemblyInfo.cs
+E:\atividade24.04\testandoConsole\testandoConsole\obj\Debug\net9.0\testandoConsole.csproj.CoreCompileInputs.cache
+E:\atividade24.04\testandoConsole\testandoConsole\obj\Debug\net9.0\testandoConsole.sourcelink.json
+E:\atividade24.04\testandoConsole\testandoConsole\obj\Debug\net9.0\testandoConsole.dll
+E:\atividade24.04\testandoConsole\testandoConsole\obj\Debug\net9.0\refint\testandoConsole.dll
+E:\atividade24.04\testandoConsole\testandoConsole\obj\Debug\net9.0\testandoConsole.pdb
+E:\atividade24.04\testandoConsole\testandoConsole\obj\Debug\net9.0\testandoConsole.genruntimeconfig.cache
+E:\atividade24.04\testandoConsole\testandoConsole\obj\Debug\net9.0\ref\testandoConsole.dll

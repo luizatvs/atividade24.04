@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\atividade24.04\\testandoConsole\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6038C8E7-0260-4434-81AA-6B28EA5BE44D}|testandoConsole\\testandoConsole.csproj|e:\\atividade24.04\\testandoconsole\\testandoconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6038C8E7-0260-4434-81AA-6B28EA5BE44D}|testandoConsole\\testandoConsole.csproj|solutionrelative:testandoconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\atividade24.04\\testandoConsole\\testandoConsole\\Program.cs",
+              "RelativeDocumentMoniker": "testandoConsole\\Program.cs",
+              "ToolTip": "E:\\atividade24.04\\testandoConsole\\testandoConsole\\Program.cs*",
+              "RelativeToolTip": "testandoConsole\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T12:48:26.765Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
